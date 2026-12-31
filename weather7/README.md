@@ -1,0 +1,7 @@
+# Independent check of relative CSG loss increases
+
+Run `python weather7/check.py .` from the numerical supplement root. Add `--out new.csv` to create a new copy of contrasts.csv. No raw observations are required. The two inputs are the daily full and reduced CSG loss totals in package/inputs_local/results and the all-station exceedance votes in regimes/results/daily_flags.csv. The check derives the ratios directly from reduced and full losses, then compares the results to regimes/results/groups.csv in the original archive.
+
+The high group comprises days with at least 51 times the cutoff in votes across all 116 stations, with the other days in the comparison group. Both groups use all valid station–dates. Columns ending in pct give 100 times the relative increase over the group's full-ensemble loss. The pp columns give the high-minus-other difference in percentage points. Suffixes lo and hi indicate percentile endpoints from 5000 paired seven-day circular block bootstrap samples within initialization year and quarter. The verification sites and the 100 input subsets are held fixed.
+
+At cutoff 5, the contrasts are −0.20 [−0.45, 0.03] and +0.02 [−0.19, 0.21] percentage points for +24 and +48 h. At all three cutoffs the intervals include zero. This gives no clear evidence of different relative penalties. It cannot establish equivalent penalties. The group labels depend on all 51 members and cannot serve as a prospective allocation rule.

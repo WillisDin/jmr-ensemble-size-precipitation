@@ -1,0 +1,7 @@
+lead,rule,days,station_dates,runs
+24,observed_ge5,221,25444,116
+24,forecast_valid_ge5,187,21526,109
+24,forecast_all_ge5,188,21641,109
+48,observed_ge5,220,25328,116
+48,forecast_valid_ge5,184,21177,103
+48,forecast_all_ge5,184,21177,103

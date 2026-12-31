@@ -1,0 +1,22 @@
+station_id,lon,lat,alt,name,n24,n48,historical_n,historical_fraction,first_historical_end,decision
+209,4.518,52.465,0,IJmond,0,0,,,,coverage_2019_2022
+210,4.43,52.171,-0.2,VALKENBURG VK,0,0,,,,coverage_2019_2022
+215,4.437,52.141,-1.1,Voorschoten,1376,1376,900,0.123203285421,2014-07-16,coverage_1997_2016
+225,4.555,52.463,4.4,IJmuiden,0,0,,,,coverage_2019_2022
+248,5.174,52.634,0.8,Wijdenes,0,0,,,,coverage_2019_2022
+249,4.979,52.644,-2.4,Berkhout,1461,1461,6494,0.888980150582,1999-03-23,coverage_1997_2016
+257,4.603,52.506,8.5,Wijk aan Zee,1461,1461,5723,0.783436002738,2001-05-02,coverage_1997_2016
+258,5.401,52.649,7.3,Houtribdijk,0,0,,,,coverage_2019_2022
+265,5.274,52.13,13.9,Soesterberg,0,0,,,,coverage_2019_2022
+285,6.399,53.575,0,Huibertgat,0,0,,,,coverage_2019_2022
+308,3.379,51.381,0,Cadzand,0,0,,,,coverage_2019_2022
+311,3.672,51.379,0,Hoofdplaat,0,0,,,,coverage_2019_2022
+312,3.622,51.768,0,Oosterschelde,0,0,,,,coverage_2019_2022
+313,3.242,51.505,0,Vlakte van De Raan,0,0,,,,coverage_2019_2022
+315,3.998,51.447,0,Hansweert,0,0,,,,coverage_2019_2022
+316,3.694,51.657,0,Schaar,0,0,,,,coverage_2019_2022
+324,4.006,51.596,0,Stavenisse,0,0,,,,coverage_2019_2022
+331,4.193,51.48,0,Tholen,0,0,,,,coverage_2019_2022
+343,4.313,51.893,3.5,Rotterdam Geulhaven,0,0,,,,coverage_2019_2022
+377,5.763,51.198,30,Ell,1461,1461,6380,0.873374401095,1999-07-15,coverage_1997_2016
+392,6.056189,51.486836,21.88,Horst,0,0,,,,coverage_2019_2022

@@ -1,0 +1,16 @@
+country,field,compared_values,unequal,equal_missing
+austria,reforecast_obs_tp_m,33440,0,583
+austria,forecast_obs_tp_m,5840,0,28
+austria,forecast_tp_m,297840,0,0
+belgium,reforecast_obs_tp_m,242440,0,0
+belgium,forecast_obs_tp_m,42340,0,0
+belgium,forecast_tp_m,2159340,0,0
+france,reforecast_obs_tp_m,66880,0,6354
+france,forecast_obs_tp_m,11680,0,84
+france,forecast_tp_m,595680,0,0
+germany,reforecast_obs_tp_m,426360,0,43191
+germany,forecast_obs_tp_m,74460,0,6173
+germany,forecast_tp_m,3797460,0,0
+netherlands,reforecast_obs_tp_m,250800,0,18388
+netherlands,forecast_obs_tp_m,43800,0,2944
+netherlands,forecast_tp_m,2233800,0,0

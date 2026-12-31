@@ -1,0 +1,3 @@
+lead,rule,n_stations,training,testing,selected_lambda,cv_fits,final_fits,max_abs_grad_cv,max_abs_grad_final,max_objective_gap,max_gradient_probe_error,rank_checks
+24,joint,116,432729,82372,1.0,20,5,2.0439198914834822e-07,1.5606633670697887e-07,0.0,3.503708065864808e-12,8
+48,joint,116,432608,82367,1.0,20,5,1.6931786135738542e-07,2.0881550240893907e-07,0.0,2.7419579736072397e-12,8

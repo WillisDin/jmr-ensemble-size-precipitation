@@ -1,0 +1,7 @@
+# German observation extension
+
+This retrospective design was written before calculating any new scores. The original German group comprises every site with an EUPPBench model threshold in the accepted 116-site panel. Thresholds and coordinates for that group stay unchanged. The additional group excludes *all* 51 IDs in the original German file, including those without a usable threshold.
+
+Use the DWD historical directory listing and its station registry. Consider every additional ID in the inclusive rectangle from 47.40 to 53.44°N and 6.50 to 14.90°E, with a station ZIP spanning 1 January 1997 to 2 January 2023. These limits extend the German panel eastward within nearly the same latitude band. Require at least 90% complete six-hour windows over 1997–2016, on each lead's 4074 historical EUPPBench dates and over 2017–2022. Use the latest listed coordinates for the additional sites, review moves and report any changed nearest grid cells. Calculate their type-8 95th percentiles separately for the two training calendars, retaining dry cases.
+
+Use historical R1 hourly sums in mm with UTC metadata. Require all six finite nonnegative values at 19, 20, 21, 22, 23 and 00 UTC. Record missing hours and missing sentinels. Keep the archive's quality levels and report the sensitivity to requiring automatic checks for verification. Compare the matched existing stations against archived 2017–18 EUPPBench observations at both leads, including ±1, ±6 and ±24 hour timing comparisons. No forecast performance is used to choose stations.

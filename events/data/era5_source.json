@@ -1,0 +1,272 @@
+{
+  "time": {
+    "array": {
+      "chunks": [
+        67706
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "lz4",
+        "id": "blosc",
+        "shuffle": 1
+      },
+      "dtype": "<i8",
+      "fill_value": null,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        1323648
+      ],
+      "zarr_format": 2
+    },
+    "attrs": {
+      "_ARRAY_DIMENSIONS": [
+        "time"
+      ],
+      "calendar": "proleptic_gregorian",
+      "units": "hours since 1900-01-01 00:00:00"
+    }
+  },
+  "latitude": {
+    "array": {
+      "chunks": [
+        721
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "lz4",
+        "id": "blosc",
+        "shuffle": 1
+      },
+      "dtype": "<f4",
+      "fill_value": "NaN",
+      "filters": null,
+      "order": "C",
+      "shape": [
+        721
+      ],
+      "zarr_format": 2
+    },
+    "attrs": {
+      "_ARRAY_DIMENSIONS": [
+        "latitude"
+      ],
+      "long_name": "latitude",
+      "units": "degrees_north"
+    }
+  },
+  "longitude": {
+    "array": {
+      "chunks": [
+        1440
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "lz4",
+        "id": "blosc",
+        "shuffle": 1
+      },
+      "dtype": "<f4",
+      "fill_value": "NaN",
+      "filters": null,
+      "order": "C",
+      "shape": [
+        1440
+      ],
+      "zarr_format": 2
+    },
+    "attrs": {
+      "_ARRAY_DIMENSIONS": [
+        "longitude"
+      ],
+      "long_name": "longitude",
+      "units": "degrees_east"
+    }
+  },
+  "mean_sea_level_pressure": {
+    "array": {
+      "chunks": [
+        1,
+        721,
+        1440
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "lz4",
+        "id": "blosc",
+        "shuffle": 1
+      },
+      "dtype": "<f4",
+      "fill_value": "NaN",
+      "filters": null,
+      "order": "C",
+      "shape": [
+        1323648,
+        721,
+        1440
+      ],
+      "zarr_format": 2
+    },
+    "attrs": {
+      "_ARRAY_DIMENSIONS": [
+        "time",
+        "latitude",
+        "longitude"
+      ],
+      "long_name": "Mean sea level pressure",
+      "short_name": "msl",
+      "standard_name": "air_pressure_at_mean_sea_level",
+      "units": "Pa"
+    }
+  },
+  "10m_u_component_of_wind": {
+    "array": {
+      "chunks": [
+        1,
+        721,
+        1440
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "lz4",
+        "id": "blosc",
+        "shuffle": 1
+      },
+      "dtype": "<f4",
+      "fill_value": "NaN",
+      "filters": null,
+      "order": "C",
+      "shape": [
+        1323648,
+        721,
+        1440
+      ],
+      "zarr_format": 2
+    },
+    "attrs": {
+      "_ARRAY_DIMENSIONS": [
+        "time",
+        "latitude",
+        "longitude"
+      ],
+      "long_name": "10 metre U wind component",
+      "short_name": "u10",
+      "units": "m s**-1"
+    }
+  },
+  "10m_v_component_of_wind": {
+    "array": {
+      "chunks": [
+        1,
+        721,
+        1440
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "lz4",
+        "id": "blosc",
+        "shuffle": 1
+      },
+      "dtype": "<f4",
+      "fill_value": "NaN",
+      "filters": null,
+      "order": "C",
+      "shape": [
+        1323648,
+        721,
+        1440
+      ],
+      "zarr_format": 2
+    },
+    "attrs": {
+      "_ARRAY_DIMENSIONS": [
+        "time",
+        "latitude",
+        "longitude"
+      ],
+      "long_name": "10 metre V wind component",
+      "short_name": "v10",
+      "units": "m s**-1"
+    }
+  },
+  "2m_temperature": {
+    "array": {
+      "chunks": [
+        1,
+        721,
+        1440
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "lz4",
+        "id": "blosc",
+        "shuffle": 1
+      },
+      "dtype": "<f4",
+      "fill_value": "NaN",
+      "filters": null,
+      "order": "C",
+      "shape": [
+        1323648,
+        721,
+        1440
+      ],
+      "zarr_format": 2
+    },
+    "attrs": {
+      "_ARRAY_DIMENSIONS": [
+        "time",
+        "latitude",
+        "longitude"
+      ],
+      "long_name": "2 metre temperature",
+      "short_name": "t2m",
+      "units": "K"
+    }
+  },
+  "total_column_water_vapour": {
+    "array": {
+      "chunks": [
+        1,
+        721,
+        1440
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "lz4",
+        "id": "blosc",
+        "shuffle": 1
+      },
+      "dtype": "<f4",
+      "fill_value": "NaN",
+      "filters": null,
+      "order": "C",
+      "shape": [
+        1323648,
+        721,
+        1440
+      ],
+      "zarr_format": 2
+    },
+    "attrs": {
+      "_ARRAY_DIMENSIONS": [
+        "time",
+        "latitude",
+        "longitude"
+      ],
+      "long_name": "Total column vertically-integrated water vapour",
+      "short_name": "tcwv",
+      "standard_name": "lwe_thickness_of_atmosphere_mass_content_of_water_vapor",
+      "units": "kg m**-2"
+    }
+  },
+  "source": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/"
+}

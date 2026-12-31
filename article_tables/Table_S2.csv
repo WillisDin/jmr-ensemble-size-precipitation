@@ -1,0 +1,9 @@
+﻿Lead (h),Quantity,Mean,Lower endpoints,Upper endpoints
+24,Full difference,−2.656,"[−6.234, −5.662]","[0.106, 0.542]"
+24,CSG loss change,1.307,"[0.970, 0.992]","[1.683, 1.725]"
+24,Adjusted D change,1.312,"[0.993, 1.007]","[1.658, 1.698]"
+24,Empirical D change,−2.690,"[−3.399, −3.325]","[−2.107, −2.048]"
+48,Full difference,−0.612,"[−5.346, −4.505]","[3.191, 3.623]"
+48,CSG loss change,1.597,"[1.222, 1.242]","[2.028, 2.094]"
+48,Adjusted D change,1.577,"[1.210, 1.226]","[1.984, 2.009]"
+48,Empirical D change,−3.748,"[−4.681, −4.599]","[−2.951, −2.848]"

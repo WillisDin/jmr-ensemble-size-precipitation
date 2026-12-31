@@ -1,0 +1,99 @@
+file,variable,shape,dtype,n,n_missing,is_tp,unequal
+austria_steps24_48.npz,forecast_tp_m,4 x 51 x 730 x 2,float32,297840,0,True,0
+austria_steps24_48.npz,forecast_dims,4,<U10,4,,False,0
+austria_steps24_48.npz,forecast_obs_tp_m,730 x 2 x 4,float64,5840,28,True,0
+austria_steps24_48.npz,forecast_obs_dims,3,<U10,3,,False,0
+austria_steps24_48.npz,reforecast_tp_m,4 x 209 x 11 x 20 x 2,float32,367840,0,True,0
+austria_steps24_48.npz,reforecast_dims,5,<U10,5,,False,0
+austria_steps24_48.npz,reforecast_obs_tp_m,209 x 20 x 2 x 4,float64,33440,583,True,0
+austria_steps24_48.npz,reforecast_obs_dims,4,<U10,4,,False,0
+austria_steps24_48.npz,forecast_time_ns,730,int64,730,,False,0
+austria_steps24_48.npz,reforecast_outer_time_ns,209,int64,209,,False,0
+austria_steps24_48.npz,reforecast_lag_years,20,int16,20,,False,0
+austria_steps24_48.npz,step_hours,2,int16,2,,False,0
+austria_steps24_48.npz,station_id,4,int64,4,,False,0
+austria_steps24_48.npz,station_name,4,<U20,4,,False,0
+austria_steps24_48.npz,station_latitude,4,float64,4,0,False,0
+austria_steps24_48.npz,station_longitude,4,float64,4,0,False,0
+austria_steps24_48.npz,station_altitude,4,float64,4,0,False,0
+austria_steps24_48.npz,model_altitude,4,float32,4,0,False,0
+belgium_steps24_48.npz,forecast_tp_m,29 x 51 x 730 x 2,float32,2159340,0,True,0
+belgium_steps24_48.npz,forecast_dims,4,<U10,4,,False,0
+belgium_steps24_48.npz,forecast_obs_tp_m,730 x 2 x 29,float64,42340,0,True,0
+belgium_steps24_48.npz,forecast_obs_dims,3,<U10,3,,False,0
+belgium_steps24_48.npz,reforecast_tp_m,29 x 209 x 11 x 20 x 2,float32,2666840,0,True,0
+belgium_steps24_48.npz,reforecast_dims,5,<U10,5,,False,0
+belgium_steps24_48.npz,reforecast_obs_tp_m,209 x 20 x 2 x 29,float64,242440,0,True,0
+belgium_steps24_48.npz,reforecast_obs_dims,4,<U10,4,,False,0
+belgium_steps24_48.npz,forecast_time_ns,730,int64,730,,False,0
+belgium_steps24_48.npz,reforecast_outer_time_ns,209,int64,209,,False,0
+belgium_steps24_48.npz,reforecast_lag_years,20,int16,20,,False,0
+belgium_steps24_48.npz,step_hours,2,int16,2,,False,0
+belgium_steps24_48.npz,station_id,29,int64,29,,False,0
+belgium_steps24_48.npz,station_name,29,<U20,29,,False,0
+belgium_steps24_48.npz,station_latitude,29,float64,29,0,False,0
+belgium_steps24_48.npz,station_longitude,29,float64,29,0,False,0
+belgium_steps24_48.npz,station_altitude,29,float64,29,0,False,0
+belgium_steps24_48.npz,model_altitude,29,float32,29,0,False,0
+france_steps24_48.npz,forecast_tp_m,8 x 51 x 730 x 2,float32,595680,0,True,0
+france_steps24_48.npz,forecast_dims,4,<U10,4,,False,0
+france_steps24_48.npz,forecast_obs_tp_m,730 x 2 x 8,float64,11680,84,True,0
+france_steps24_48.npz,forecast_obs_dims,3,<U10,3,,False,0
+france_steps24_48.npz,reforecast_tp_m,8 x 209 x 11 x 20 x 2,float32,735680,0,True,0
+france_steps24_48.npz,reforecast_dims,5,<U10,5,,False,0
+france_steps24_48.npz,reforecast_obs_tp_m,209 x 20 x 2 x 8,float64,66880,6354,True,0
+france_steps24_48.npz,reforecast_obs_dims,4,<U10,4,,False,0
+france_steps24_48.npz,forecast_time_ns,730,int64,730,,False,0
+france_steps24_48.npz,reforecast_outer_time_ns,209,int64,209,,False,0
+france_steps24_48.npz,reforecast_lag_years,20,int16,20,,False,0
+france_steps24_48.npz,step_hours,2,int16,2,,False,0
+france_steps24_48.npz,station_id,8,int32,8,,False,0
+france_steps24_48.npz,station_name,8,<U20,8,,False,0
+france_steps24_48.npz,station_latitude,8,float64,8,0,False,0
+france_steps24_48.npz,station_longitude,8,float64,8,0,False,0
+france_steps24_48.npz,station_altitude,8,float64,8,0,False,0
+france_steps24_48.npz,model_altitude,8,float32,8,0,False,0
+germany_steps24_48.npz,forecast_tp_m,51 x 51 x 730 x 2,float32,3797460,0,True,0
+germany_steps24_48.npz,forecast_dims,4,<U10,4,,False,0
+germany_steps24_48.npz,forecast_obs_tp_m,730 x 2 x 51,float64,74460,6173,True,0
+germany_steps24_48.npz,forecast_obs_dims,3,<U10,3,,False,0
+germany_steps24_48.npz,reforecast_tp_m,51 x 209 x 11 x 20 x 2,float32,4689960,0,True,0
+germany_steps24_48.npz,reforecast_dims,5,<U10,5,,False,0
+germany_steps24_48.npz,reforecast_obs_tp_m,209 x 20 x 2 x 51,float64,426360,43191,True,0
+germany_steps24_48.npz,reforecast_obs_dims,4,<U10,4,,False,0
+germany_steps24_48.npz,forecast_time_ns,730,int64,730,,False,0
+germany_steps24_48.npz,reforecast_outer_time_ns,209,int64,209,,False,0
+germany_steps24_48.npz,reforecast_lag_years,20,int16,20,,False,0
+germany_steps24_48.npz,step_hours,2,int16,2,,False,0
+germany_steps24_48.npz,station_id,51,int32,51,,False,0
+germany_steps24_48.npz,station_name,51,<U20,51,,False,0
+germany_steps24_48.npz,station_latitude,51,float64,51,0,False,0
+germany_steps24_48.npz,station_longitude,51,float64,51,0,False,0
+germany_steps24_48.npz,station_altitude,51,float64,51,0,False,0
+germany_steps24_48.npz,model_altitude,51,float32,51,0,False,0
+netherlands_steps24_48.npz,forecast_tp_m,30 x 51 x 730 x 2,float32,2233800,0,True,0
+netherlands_steps24_48.npz,forecast_dims,4,<U10,4,,False,0
+netherlands_steps24_48.npz,forecast_obs_tp_m,730 x 2 x 30,float64,43800,2944,True,0
+netherlands_steps24_48.npz,forecast_obs_dims,3,<U10,3,,False,0
+netherlands_steps24_48.npz,reforecast_tp_m,30 x 209 x 11 x 20 x 2,float32,2758800,0,True,0
+netherlands_steps24_48.npz,reforecast_dims,5,<U10,5,,False,0
+netherlands_steps24_48.npz,reforecast_obs_tp_m,209 x 20 x 2 x 30,float64,250800,18388,True,0
+netherlands_steps24_48.npz,reforecast_obs_dims,4,<U10,4,,False,0
+netherlands_steps24_48.npz,forecast_time_ns,730,int64,730,,False,0
+netherlands_steps24_48.npz,reforecast_outer_time_ns,209,int64,209,,False,0
+netherlands_steps24_48.npz,reforecast_lag_years,20,int16,20,,False,0
+netherlands_steps24_48.npz,step_hours,2,int16,2,,False,0
+netherlands_steps24_48.npz,station_id,30,int64,30,,False,0
+netherlands_steps24_48.npz,station_name,30,<U20,30,,False,0
+netherlands_steps24_48.npz,station_latitude,30,float64,30,0,False,0
+netherlands_steps24_48.npz,station_longitude,30,float64,30,0,False,0
+netherlands_steps24_48.npz,station_altitude,30,float64,30,0,False,0
+netherlands_steps24_48.npz,model_altitude,30,float32,30,0,False,0
+official_reforecast_coordinates.npz,year,20,int64,20,,False,0
+official_reforecast_coordinates.npz,step,20,int64,20,,False,0
+official_reforecast_coordinates.npz,valid_time,209 x 20 x 2,datetime64[ns],8360,,False,0
+official_reforecast_coordinates.npz,year_dims,1,<U4,1,,False,0
+official_reforecast_coordinates.npz,step_dims,1,<U4,1,,False,0
+official_reforecast_coordinates.npz,valid_time_dims,3,<U4,3,,False,0
+official_reforecast_coordinates.npz,valid_time_units,,<U31,1,,False,0
+official_reforecast_coordinates.npz,selected_step_indices,2,int64,2,,False,0

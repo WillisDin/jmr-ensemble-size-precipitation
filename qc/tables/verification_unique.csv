@@ -1,0 +1,2 @@
+start,end,dates,stations,n,zeros,positive,no_record,quantity_null,no_quantity,missing_quantity_eupp_zero,missing_quantity_eupp_positive,quantity,range1,range2,other_range,amount_equal,range1_equal,rmi_wet_eupp_zero,rmi_dry_eupp_wet
+2017-01-02,2019-01-02,731,28,20468,15709,4759,273,1472,1745,1745,0,18723,18723,0,0,18723,18723,0,0
